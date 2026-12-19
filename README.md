@@ -26,3 +26,4 @@ Aplicación de escritorio desarrollada en **C# con Windows Forms** para la asign
 - **IDE recomendado:** Visual Studio
 
 ## Capturas de Pantalla
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 173502" src="https://github.com/user-attachments/assets/f1928a6e-f74a-43a7-9ed3-377e6840c803" />
